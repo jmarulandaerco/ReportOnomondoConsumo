@@ -1,0 +1,71 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# VSCode settings
+.vscode/
+
+# PyCharm settings
+.idea/
+
+# Python wheel package
+*.whl
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Pytest
+.cache
+*.cover
+.coverage.*
+nosetests.xml
+coverage.xml
+*.hypothesis/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+.dmypy.json*
+
+# Pyre type checker
+.pyre/
+
+# Pytest cache
+.pytest_cache/
+
+# Pylint
+pylint-report.txt
+pylint-global-vars.txt
+
+# Sphinx documentation
+docs/_build/
+build/
+temp/
+
+# .env file (environment variables)
+.env
+
+# Flask instance folder
+instance/
+
+# Scrapy
+.scrapy
+
+# PyInstaller
+*.spec
+
+# pyenv
+.python-version
+
+# Environments created by Conda or pipenv
+conda-env/
+Pipfile.lock
